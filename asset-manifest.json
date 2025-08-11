@@ -1,0 +1,15 @@
+{
+  "files": {
+    "main.css": "/camera_transcriber/static/css/main.b2186a59.css",
+    "main.js": "/camera_transcriber/static/js/main.6ec7e69e.js",
+    "static/js/453.f2342be2.chunk.js": "/camera_transcriber/static/js/453.f2342be2.chunk.js",
+    "index.html": "/camera_transcriber/index.html",
+    "main.b2186a59.css.map": "/camera_transcriber/static/css/main.b2186a59.css.map",
+    "main.6ec7e69e.js.map": "/camera_transcriber/static/js/main.6ec7e69e.js.map",
+    "453.f2342be2.chunk.js.map": "/camera_transcriber/static/js/453.f2342be2.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.b2186a59.css",
+    "static/js/main.6ec7e69e.js"
+  ]
+}
